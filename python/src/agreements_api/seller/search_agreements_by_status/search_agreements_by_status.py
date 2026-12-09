@@ -33,7 +33,7 @@ MAX_PAGE_RESULTS = 10
 party_type_list = ["Proposer"]
 agreement_type_list = ["PurchaseAgreement"]
 
-# Accepted values: "ACTIVE", "TERMINATED", "CANCELED", "EXPIRED", "REPLACED", "RENEWED"
+# Accepted values: "ACTIVE", "TERMINATED", "CANCELLED", "EXPIRED", "REPLACED", "RENEWED"
 status_list = ["ACTIVE"]
 
 filter_list = [
